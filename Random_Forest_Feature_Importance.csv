@@ -1,0 +1,161 @@
+Feature,Importance
+num__WeekOfMonth,0.02330195668123329
+num__WeekOfMonthClaimed,0.022825992801975083
+num__Age,0.044386017126373085
+num__Deductible,0.012497224893124164
+num__DriverRating,0.02056312586985289
+num__Year,0.021904159917131835
+cat__Month_Apr,0.004753481175164909
+cat__Month_Aug,0.004254991905751918
+cat__Month_Dec,0.005294072774906161
+cat__Month_Feb,0.004875657673243781
+cat__Month_Jan,0.004967485869173466
+cat__Month_Jul,0.004955377783562811
+cat__Month_Jun,0.0048896066742879045
+cat__Month_Mar,0.005247299228824939
+cat__Month_May,0.004407510530835214
+cat__Month_Nov,0.0048741780865049706
+cat__Month_Oct,0.005124589533554108
+cat__Month_Sep,0.004553210343790013
+cat__DayOfWeek_Friday,0.006855027580676345
+cat__DayOfWeek_Monday,0.008000363575397868
+cat__DayOfWeek_Saturday,0.006817259662466476
+cat__DayOfWeek_Sunday,0.006563317490150411
+cat__DayOfWeek_Thursday,0.00626547005931486
+cat__DayOfWeek_Tuesday,0.00716140970735849
+cat__DayOfWeek_Wednesday,0.006652250893087307
+cat__Make_Accura,0.004743573736998893
+cat__Make_BMW,9.055159541638684e-05
+cat__Make_Chevrolet,0.005822326496606492
+cat__Make_Dodge,0.00039910799568481487
+cat__Make_Ferrari,8.643876589852377e-06
+cat__Make_Ford,0.0030204900947706217
+cat__Make_Honda,0.006598410583807294
+cat__Make_Jaguar,1.5079744778858551e-05
+cat__Make_Lexus,1.2929752698451876e-05
+cat__Make_Mazda,0.006359959956716061
+cat__Make_Mecedes,1.1588446225029092e-05
+cat__Make_Mercury,0.0010999421126730473
+cat__Make_Nisson,0.00025920929237413623
+cat__Make_Pontiac,0.007848624231909077
+cat__Make_Porche,1.7396274790063917e-05
+cat__Make_Saab,0.0010351247885329261
+cat__Make_Saturn,0.0005845073013669686
+cat__Make_Toyota,0.008438508015290858
+cat__Make_VW,0.0025479898526100343
+cat__AccidentArea_Rural,0.004792915795446741
+cat__AccidentArea_Urban,0.004962424910627112
+cat__DayOfWeekClaimed_Friday,0.007187414249541709
+cat__DayOfWeekClaimed_Monday,0.008270796616948633
+cat__DayOfWeekClaimed_Saturday,0.0015611533513893233
+cat__DayOfWeekClaimed_Sunday,0.0005375322928362105
+cat__DayOfWeekClaimed_Thursday,0.007181838859107687
+cat__DayOfWeekClaimed_Tuesday,0.008593013448959935
+cat__DayOfWeekClaimed_Wednesday,0.007881934590781965
+cat__MonthClaimed_Apr,0.004924291380910584
+cat__MonthClaimed_Aug,0.003939084257348223
+cat__MonthClaimed_Dec,0.0052162860712580165
+cat__MonthClaimed_Feb,0.004668708341539073
+cat__MonthClaimed_Jan,0.005065178515662133
+cat__MonthClaimed_Jul,0.004434068421554212
+cat__MonthClaimed_Jun,0.004619316806629443
+cat__MonthClaimed_Mar,0.00548503743195525
+cat__MonthClaimed_May,0.005280617444058256
+cat__MonthClaimed_Nov,0.005989577772325761
+cat__MonthClaimed_Oct,0.004647421746967994
+cat__MonthClaimed_Sep,0.004490076260668827
+cat__Sex_Female,0.004741352541484569
+cat__Sex_Male,0.005057770245117146
+cat__MaritalStatus_Divorced,0.0005112269535016286
+cat__MaritalStatus_Married,0.0066507459134796665
+cat__MaritalStatus_Single,0.006888016714369516
+cat__MaritalStatus_Widow,0.00018055840110994757
+cat__Fault_Policy Holder,0.06609414887001362
+cat__Fault_Third Party,0.06198618925405268
+cat__PolicyType_Sedan - All Perils,0.00901280587262682
+cat__PolicyType_Sedan - Collision,0.00578234288965337
+cat__PolicyType_Sedan - Liability,0.036866442749555244
+cat__PolicyType_Sport - All Perils,0.00018669980275573116
+cat__PolicyType_Sport - Collision,0.004533878055059784
+cat__PolicyType_Sport - Liability,1.4180281407324885e-06
+cat__PolicyType_Utility - All Perils,0.0021631197360593973
+cat__PolicyType_Utility - Collision,0.00022336632788774976
+cat__PolicyType_Utility - Liability,0.00012833026085538396
+cat__VehicleCategory_Sedan,0.017760651113055345
+cat__VehicleCategory_Sport,0.029000086392686152
+cat__VehicleCategory_Utility,0.00178753440774161
+cat__VehiclePrice_20000 to 29000,0.008726311813989234
+cat__VehiclePrice_30000 to 39000,0.0069647446624147135
+cat__VehiclePrice_40000 to 59000,0.002361550113757593
+cat__VehiclePrice_60000 to 69000,0.0004413384226595987
+cat__VehiclePrice_less than 20000,0.003931647951416364
+cat__VehiclePrice_more than 69000,0.006500893818517609
+cat__RepNumber_1,0.004388870931109999
+cat__RepNumber_10,0.004556164291307712
+cat__RepNumber_11,0.006140464888684126
+cat__RepNumber_12,0.004360704488673084
+cat__RepNumber_13,0.004827845755038214
+cat__RepNumber_14,0.003943896866608928
+cat__RepNumber_15,0.004450902967987923
+cat__RepNumber_16,0.004414048642716567
+cat__RepNumber_2,0.004330961476920454
+cat__RepNumber_3,0.004634401350447733
+cat__RepNumber_4,0.0042739000790022515
+cat__RepNumber_5,0.004960908619559962
+cat__RepNumber_6,0.005423437210361287
+cat__RepNumber_7,0.0057328401332510355
+cat__RepNumber_8,0.005060640133982484
+cat__RepNumber_9,0.004578613518544367
+cat__Days_Policy_Accident_1 to 7,2.360957530458091e-05
+cat__Days_Policy_Accident_15 to 30,0.00025743739476752933
+cat__Days_Policy_Accident_8 to 15,0.000312567366668112
+cat__Days_Policy_Accident_more than 30,0.0010023597213648404
+cat__Days_Policy_Accident_none,0.0006397620234192474
+cat__Days_Policy_Claim_15 to 30,0.000796092660497933
+cat__Days_Policy_Claim_8 to 15,0.00011596982680692056
+cat__Days_Policy_Claim_more than 30,0.0006787231944410063
+cat__Days_Policy_Claim_none,2.536187952843806e-05
+cat__PastNumberOfClaims_1,0.007783773313590766
+cat__PastNumberOfClaims_2 to 4,0.00811686760374267
+cat__PastNumberOfClaims_more than 4,0.005993050102272354
+cat__PastNumberOfClaims_none,0.009169989135163419
+cat__AgeOfVehicle_2 years,0.0003999497640670376
+cat__AgeOfVehicle_3 years,0.0006982964336782298
+cat__AgeOfVehicle_4 years,0.002235560613267004
+cat__AgeOfVehicle_5 years,0.0042015843967934076
+cat__AgeOfVehicle_6 years,0.0067802823756189816
+cat__AgeOfVehicle_7 years,0.008552512680646683
+cat__AgeOfVehicle_more than 7,0.006835418251317094
+cat__AgeOfVehicle_new,0.001450469937960767
+cat__AgeOfPolicyHolder_16 to 17,0.0013978989700144011
+cat__AgeOfPolicyHolder_18 to 20,7.873878983929678e-05
+cat__AgeOfPolicyHolder_21 to 25,0.0008027186317739551
+cat__AgeOfPolicyHolder_26 to 30,0.002249232619442262
+cat__AgeOfPolicyHolder_31 to 35,0.0067823212087127546
+cat__AgeOfPolicyHolder_36 to 40,0.007492258682715311
+cat__AgeOfPolicyHolder_41 to 50,0.006680976349821588
+cat__AgeOfPolicyHolder_51 to 65,0.004187244739704898
+cat__AgeOfPolicyHolder_over 65,0.0018966340259078899
+cat__PoliceReportFiled_No,0.0027077459770438917
+cat__PoliceReportFiled_Yes,0.002848965662085374
+cat__WitnessPresent_No,0.0004363767340745823
+cat__WitnessPresent_Yes,0.0004151457364797077
+cat__AgentType_External,0.001021483162569884
+cat__AgentType_Internal,0.0009062676137414593
+cat__NumberOfSuppliments_1 to 2,0.006866496628434655
+cat__NumberOfSuppliments_3 to 5,0.005833308533616129
+cat__NumberOfSuppliments_more than 5,0.007829468005438092
+cat__NumberOfSuppliments_none,0.008477129997142679
+cat__AddressChange_Claim_1 year,0.0007948366830061808
+cat__AddressChange_Claim_2 to 3 years,0.012962740557446598
+cat__AddressChange_Claim_4 to 8 years,0.0024010984048853266
+cat__AddressChange_Claim_no change,0.00948103464634602
+cat__AddressChange_Claim_under 6 months,0.0002094644671768281
+cat__NumberOfCars_1 vehicle,0.003928108279968597
+cat__NumberOfCars_2 vehicles,0.002558477842956028
+cat__NumberOfCars_3 to 4,0.0021462946806351073
+cat__NumberOfCars_5 to 8,0.00016963435652576268
+cat__NumberOfCars_more than 8,2.4998552502451417e-05
+cat__BasePolicy_All Perils,0.012485537726618295
+cat__BasePolicy_Collision,0.009313434545654007
+cat__BasePolicy_Liability,0.033348825716546446
